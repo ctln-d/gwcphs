@@ -105,8 +105,8 @@ header {
 .nav-list li:active a span,
 .nav-list li:focus-within a span {
     background-color: #0D9C90;
-    border: 2px dotted white;
-    padding: 0 6px;
+    padding: 0px 4px;
+    outline: 2px dotted white;
 }
 
 .body {
@@ -114,10 +114,33 @@ header {
     background-color: #BBBBBB;
     border: none;
 	border-radius: 0;
-    box-shadow: inset -3px -3px #0a0a0a, inset 3px 3px #fff, inset -6px -6px grey, inset 6px 6px #dfdfdf;
+    box-shadow: inset -2px -2px #0a0a0a, 
+                inset 2px 2px #fff, 
+                inset -4px -4px grey, 
+                inset 4px 4px #dfdfdf;
     box-sizing: border-box;
-    padding: 3.2px 6px; /* top bottom, left right */
+    padding: 4px 4px; /* top bottom, left right */
     margin: 20px 100px;
+}
+
+.window img {
+    border: none;
+	border-radius: 0;
+    box-shadow: inset -2px -2px #0a0a0a,
+                inset 2px 2px #fff, 
+                inset -4px -4px grey, 
+                inset 4px 4px #dfdfdf;
+    box-sizing: border-box;
+    padding: 4px;
+}
+
+.window a img:active {
+    box-shadow: inset -2px -2px #ffffff, 
+                inset 2px 2px #0a0a0a, 
+                inset -4px -4px #dfdfdf, 
+                inset 4px 4px #808080;
+    padding: 6px 2px 2px 6px;
+    /* fix padding */
 }
 
 .gallery {
@@ -138,8 +161,9 @@ header {
     height: 154px;
 }
 
-.item-title {
-    font-size: 35px;
+.item h1 {
+    font-size: 27px;
+    font-weight: normal;
 }
 
 .item-author {
@@ -155,7 +179,10 @@ button {
     background: #BBBBBB;
 	border: none;
 	border-radius: 0;
-    box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px grey, inset 2px 2px #dfdfdf;
+    box-shadow: inset -1px -1px #0a0a0a, 
+                inset 1px 1px #fff, 
+                inset -2px -2px grey, 
+                inset 2px 2px #dfdfdf;
     box-sizing: border-box;
     color: transparent;
     min-height: 23px;
@@ -170,7 +197,10 @@ button {
 }
 
 button:active {
-    box-shadow: inset -1px -1px #ffffff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf, inset 2px 2px #808080;
+    box-shadow: inset -1px -1px #ffffff, 
+                inset 1px 1px #0a0a0a, 
+                inset -2px -2px #dfdfdf, 
+                inset 2px 2px #808080;
     padding: 2px 11px 0 13px;
 }
 
